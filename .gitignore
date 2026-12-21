@@ -1,0 +1,9 @@
+# Local lab data and temporary files
+*.log
+*.har
+*.session
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
